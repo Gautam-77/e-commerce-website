@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="#" aria-label="FreshMart home">
+        <span class="logo-mark">F</span>
+        <span>FreshMart</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-actions" id="navActions">
+        <div class="location">
+          <strong>Delivery in 10 minutes</strong>
+          <span>Bangalore, Karnataka</span>
+        </div>
+
+        <form class="search-bar" role="search">
+          <input type="search" placeholder="Search for milk, bread, fruits..." aria-label="Search groceries">
+          <button type="submit">Search</button>
+        </form>
+
+        <div id="userArea">
+        <button class="login-btn" id="openAuth" type="button">
+          Login
+        </button>
+        </div>
+        <button class="cart-btn" type="button">
+          <span class="cart-icon">🛒</span>
+          My Cart
+        </button>
+      </div>
+    </nav>
+  </header>
+
+        <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Daily essentials delivered fast</p>
+        <h1>Groceries at your doorstep in minutes.</h1>
+        <p class="hero-copy">Shop fresh fruits, pantry staples, snacks, dairy, and household essentials with quick local delivery.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#products">Shop Now</a>
+          <a class="secondary-link" href="#categories">Explore Categories</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Featured grocery offers">
+        <div class="offer-card offer-large">
+          <span>Fresh Deal</span>
+          <strong>Up to 40% off vegetables</strong>
+        </div>
+        <div class="offer-grid">
+          <div class="offer-card">🥛<strong>Dairy</strong></div>
+          <div class="offer-card">🍎<strong>Fruits</strong></div>
+          <div class="offer-card">🍪<strong>Snacks</strong></div>
+          <div class="offer-card">🧴<strong>Care</strong></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <h2>Shop by category</h2>
+        <a href="#">View all</a>
+      </div>
+
+      
+      <div class="categories-grid">
+        <article class="category-card" data-category="vegetables">
+          <img src="Image/vegetables.webp" alt="Fresh vegetables">
+          <h3>Vegetables</h3>
+        </article>
+        <article class="category-card" data-category="fruits">
+          <img src="Image/Fruits.jpg" alt="Fresh fruits">
+          <h3>Fruits</h3>
+        </article>
+        <article class="category-card" data-category="Dairy">
+          <img src="Image/Dairy.jpg" alt="Dairy products">
+          <h3>Dairy</h3>
+        </article>
+        <article class="category-card" data-category="Bakery">
+          <img src="Image/Bakery.avif" alt="Bakery items">
+          <h3>Bakery</h3>
+        </article>
+        <article class="category-card" data-category="Drinks">
+          <img src="Image/Drinks.jpg" alt="Beverages">
+          <h3>Drinks</h3>
+        </article>
+        <article class="category-card" data-category="Snacks">
+          <img src="Image/Snacks.jpeg" alt="Snacks">
+          <h3>Snacks</h3>
+        </article>
+        <article class="category-card" data-category="personal Care">
+          <img src="Image/personal care.webp" alt="Personal care products">
+          <h3>Personal Care</h3>
+        </article>
+        <article class="category-card" data-category="Home Care">
+          <img src="Image/household.jpeg" alt="Home care products">
+          <h3>Home Care</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <h2>Popular products</h2>
+        <a href="#">See more</a>
+      </div>
+
+      
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-image">
+            <img src="Image/Banana.jpg" alt="Fresh banana">
+          </div>
+          <div class="product-info">
+            <p class="delivery-time">10 min</p>
+            <h3>Fresh Banana</h3>
+            <p class="quantity">1 dozen</p>
+          </div>
+          <div class="product-bottom">
+            <strong>Rs. 68</strong>
+            <button type="button">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="Image/Milk.jpg" alt="Amul Taaza milk">
+          </div>
+          <div class="product-info">
+            <p class="delivery-time">8 min</p>
+            <h3>Amul Taaza Milk</h3>
+            <p class="quantity">1 L</p>
+          </div>
+          <div class="product-bottom">
+            <strong>Rs. 72</strong>
+            <button type="button">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="Image/Bread.webp" alt="Whole wheat bread">
+          </div>
+          <div class="product-info">
+            <p class="delivery-time">12 min</p>
+            <h3>Whole Wheat Bread</h3>
+            <p class="quantity">400 g</p>
+          </div>
+          <div class="product-bottom">
+            <strong>Rs. 45</strong>
+            <button type="button">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="Image/potato.jpg" alt="Farm potatoes">
+          </div>
+          <div class="product-info">
+            <p class="delivery-time">9 min</p>
+            <h3>Farm Potatoes</h3>
+            <p class="quantity">1 kg</p>
+          </div>
+          <div class="product-bottom">
+            <strong>Rs. 38</strong>
+            <button type="button">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="Image/Apples.webp" alt="Red apples">
+          </div>
+          <div class="product-info">
+            <p class="delivery-time">10 min</p>
+            <h3>Shimla Apple</h3>
+            <p class="quantity">4 pieces</p>
+          </div>
+          <div class="product-bottom">
+            <strong>Rs. 96</strong>
+            <button type="button">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="Image/Chips.jpg" alt="Potato chips">
+          </div>
+          <div class="product-info">
+            <p class="delivery-time">7 min</p>
+            <h3>Classic Salted Chips</h3>
+            <p class="quantity">52 g</p>
+          </div>
+          <div class="product-bottom">
+            <strong>Rs. 20</strong>
+            <button type="button">Add</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-products" id="noProducts" hidden>No products found.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <h2>My Cart</h2>
+        <p id="cartSummary">0 items</p>
+      </div>
+      <button class="cart-close" type="button" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">Rs. 0</strong>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn" type="button">
+        Cheackout
+      </button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+
+  <div class="product-modal-overlay" id="productModalOverlay" hidden></div>
+  <section class="product-modal" id="productModal" aria-hidden="true" aria-labelledby="modalProductName" role="dialog">
+    <button class="modal-close" type="button" aria-label="Close product details">&times;</button>
+    <div class="modal-image">
+      <img id="modalProductImage" src="" alt="">
+    </div>
+    <div class="modal-content">
+      <p class="modal-label">Product details</p>
+      <h2 id="modalProductName"></h2>
+      <p class="modal-quantity" id="modalProductQuantity"></p>
+      <p class="modal-description" id="modalProductDescription"></p>
+      <div class="modal-bottom">
+        <strong id="modalProductPrice">Rs. 0</strong>
+        <button class="modal-add-btn" id="modalAddToCart" type="button">Add to cart</button>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div>
+      <a class="logo footer-logo" href="#">
+        <span class="logo-mark">F</span>
+        <span>FreshMart</span>
+      </a>
+      <p>Fast grocery delivery for fresh food, snacks, and daily household essentials.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Help</a>
+      <a href="#">Privacy</a>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+<div class="auth-overlay" id="authOverlay" style="display:none"></div>
+
+<div class="auth-modal" id="authModal" style="display: none;">
+
+    <!-- LOGIN FORM -->
+    <div id="loginSection">
+
+        <h2>Login</h2>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Email Address"
+                    required
+                >
+            </div>
+
+            <div class="input-group password-box">
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="toggle-password"
+                    data-target="loginPassword"
+                >
+                    👁
+                </button>
+
+            </div>
+
+            <label class="remember">
+                <input type="checkbox" id="rememberMe">
+                Remember Me
+            </label>
+
+            <button type="submit" class="auth-btn">
+                Login
+            </button>
+
+            <p class="switch-link">
+                Don't have account?
+                <span id="showSignup">
+                    Sign Up
+                </span>
+            </p>
+
+            <p class="forgot-link" id="forgotPassword">
+                Forgot Password?
+            </p>
+
+        </form>
+
+    </div>
+
+    <!-- SIGNUP FORM -->
+    <div id="signupSection" style="display:none">
+
+    <h2>Create Account</h2>
+
+    <form id="signupForm">
+
+        <div class="input-group">
+            <input
+                type="text"
+                id="signupName"
+                placeholder="Full Name"
+                required
+            >
+        </div>
+
+        <div class="input-group">
+            <input
+                type="email"
+                id="signupEmail"
+                placeholder="Email Address"
+                required
+            >
+        </div>
+
+        <div class="input-group password-box">
+
+            <input
+                type="password"
+                id="signupPassword"
+                placeholder="Password"
+                required
+            >
+
+            <button
+                type="button"
+                class="toggle-password"
+                data-target="signupPassword">
+                <i class="fa-solid fa-eye"></i>
+            </button>
+
+        </div>
+
+        <div id="passwordStrength"></div>
+
+        <div class="input-group password-box">
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required
+            >
+
+            <button
+                type="button"
+                class="toggle-password"
+                data-target="confirmPassword">
+                <i class="fa-solid fa-eye"></i>
+            </button>
+
+        </div>
+
+        <button type="submit" class="auth-btn">
+            Create Account
+        </button>
+
+        <p class="switch-link">
+            Already have an account?
+            <span id="showLogin">Login</span>
+        </p>
+
+    </form>
+
+</div>
+</div>
+
+   <!-- CHECKOUT MODAL -->
+
+<div class="auth-overlay" id="checkoutOverlay"></div>
+
+<div class="checkout-modal" id="checkoutModal">
+
+    <h2>Checkout</h2>
+
+    <form id="checkoutForm">
+
+        <div class="input-group">
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Full Name"
+                required
+            >
+        </div>
+
+        <div class="input-group">
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Mobile Number"
+                required
+            >
+        </div>
+
+        <div class="input-group">
+            <textarea
+                id="customerAddress"
+                placeholder="Delivery Address"
+                required
+            ></textarea>
+        </div>
+
+        <div class="payment-method">
+
+            <label>
+                <input
+                    type="radio"
+                    name="payment"
+                    value="Cash On Delivery"
+                    checked
+                >
+                Cash On Delivery
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="payment"
+                    value="UPI"
+                >
+                UPI
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="payment"
+                    value="Card"
+                >
+                Debit/Credit Card
+            </label>
+
+        </div>
+
+        <div class="order-summary">
+
+            <h3>Order Summary</h3>
+
+            <p id="checkoutItems"></p>
+
+            <p id="checkoutTotal"></p>
+
+        </div>
+
+        <button
+            type="submit"
+            class="auth-btn">
+            Place Order
+        </button>
+
+    </form>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
